@@ -1,0 +1,183 @@
+INFO:     127.0.0.1:55730 - "GET /status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54933 - "POST /start HTTP/1.1" 200 OK
+[Gen 1] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.020520144830014905, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.020520144830014905, 'slippage_tolerance': 0.04680563300464227, 'gas_multiplier': 1.0231844374540817}
+[Gen 2] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.020512226733865983, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.020512226733865983, 'slippage_tolerance': 0.05312528749756002, 'gas_multiplier': 1.0518173274680855}
+[Gen 3] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.020321711061798368, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.020321711061798368, 'slippage_tolerance': 0.06056409147461163, 'gas_multiplier': 1.0}
+[Gen 4] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.021825453611461286, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.021825453611461286, 'slippage_tolerance': 0.06639252467499962, 'gas_multiplier': 1.0}
+[Gen 5] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.022976308973785282, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.022976308973785282, 'slippage_tolerance': 0.06948172118615237, 'gas_multiplier': 1.0052985842709234}
+[Gen 6] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.025014099712677988, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.025014099712677988, 'slippage_tolerance': 0.058691244043516104, 'gas_multiplier': 1.0}
+[Gen 7] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.027436951046584224, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.027436951046584224, 'slippage_tolerance': 0.05666625155829992, 'gas_multiplier': 1.0650428036133361}
+[Gen 8] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.027436951046584224, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.027436951046584224, 'slippage_tolerance': 0.05666625155829992, 'gas_multiplier': 1.0650428036133361}
+[Gen 9] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.025484647744987297, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.025484647744987297, 'slippage_tolerance': 0.058224112753774704, 'gas_multiplier': 1.0012814030069435}
+[Gen 10] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.024733011992104533, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.024733011992104533, 'slippage_tolerance': 0.051271843403754576, 'gas_multiplier': 1.0}
+[Gen 11] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.02511470283034751, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.02511470283034751, 'slippage_tolerance': 0.045577763326343335, 'gas_multiplier': 1.0}
+[Gen 12] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.02511470283034751, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.02511470283034751, 'slippage_tolerance': 0.045577763326343335, 'gas_multiplier': 1.0}
+[Gen 13] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.026421731047332628, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.026421731047332628, 'slippage_tolerance': 0.042535554910794596, 'gas_multiplier': 1.0}
+[Gen 14] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.026155936583320348, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.026155936583320348, 'slippage_tolerance': 0.053007477762246215, 'gas_multiplier': 1.066534216806442}
+[Gen 15] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.0249673441714335, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.0249673441714335, 'slippage_tolerance': 0.05544486071646655, 'gas_multiplier': 1.186128753422444}
+[Gen 16] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.024098600196166654, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.024098600196166654, 'slippage_tolerance': 0.05218047072391621, 'gas_multiplier': 1.1164711262971292}
+[Gen 17] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.022171561318616986, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.022171561318616986, 'slippage_tolerance': 0.05749307016709672, 'gas_multiplier': 1.1050381950082981}
+[Gen 18] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.023509962555336494, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.023509962555336494, 'slippage_tolerance': 0.06469828695794105, 'gas_multiplier': 1.089577219317123}
+[Gen 19] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.025669330374064697, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.025669330374064697, 'slippage_tolerance': 0.06631880504456053, 'gas_multiplier': 1.0805467260004535}
+[Gen 20] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.027780401848583956, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.027780401848583956, 'slippage_tolerance': 0.07234661330934906, 'gas_multiplier': 1.0541228966852776}
+[Gen 21] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.027894819731226202, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.027894819731226202, 'slippage_tolerance': 0.07206901802774636, 'gas_multiplier': 1.084188179855385}
+[Gen 22] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.027017876429086554, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.027017876429086554, 'slippage_tolerance': 0.06344837808746479, 'gas_multiplier': 1.0299001880264382}
+[Gen 23] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.029468913832160264, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.029468913832160264, 'slippage_tolerance': 0.07099649555751922, 'gas_multiplier': 1.010618505606498}
+[Gen 24] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.02839015626219645, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.02839015626219645, 'slippage_tolerance': 0.06748515614748735, 'gas_multiplier': 1.089286124633275}
+[Gen 25] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.029817701890926435, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.029817701890926435, 'slippage_tolerance': 0.07356947525876653, 'gas_multiplier': 1.0}
+[Gen 26] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.03161730219891381, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03161730219891381, 'slippage_tolerance': 0.06580235486983974, 'gas_multiplier': 1.091995309321994}
+[Gen 27] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.03404631342622482, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03404631342622482, 'slippage_tolerance': 0.06495812519439303, 'gas_multiplier': 1.1746877023464755}
+[Gen 28] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.036562420517309936, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.036562420517309936, 'slippage_tolerance': 0.050746997375537554, 'gas_multiplier': 1.279833787651889}
+[Gen 29] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.035296071698258616, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.035296071698258616, 'slippage_tolerance': 0.056307468234879934, 'gas_multiplier': 1.2547893630244489}
+[Gen 30] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.03247907370674057, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03247907370674057, 'slippage_tolerance': 0.06618644372813147, 'gas_multiplier': 1.153296331977639}
+[Gen 31] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.03272161387383158, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03272161387383158, 'slippage_tolerance': 0.06570739795717584, 'gas_multiplier': 1.1804435607415855}
+[Gen 32] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.03272161387383158, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03272161387383158, 'slippage_tolerance': 0.06570739795717584, 'gas_multiplier': 1.1804435607415855}
+[Gen 33] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.03272161387383158, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03272161387383158, 'slippage_tolerance': 0.06570739795717584, 'gas_multiplier': 1.1804435607415855}
+[Gen 34] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.030278359638663398, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.030278359638663398, 'slippage_tolerance': 0.07410443921989242, 'gas_multiplier': 1.2252067696016484}
+[Gen 35] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.032260897109950955, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.032260897109950955, 'slippage_tolerance': 0.07171756566586432, 'gas_multiplier': 1.2560092588471277}
+[Gen 36] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.03379673146171239, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03379673146171239, 'slippage_tolerance': 0.07837324935743979, 'gas_multiplier': 1.1301711742408738}
+[Gen 37] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.03213473249091177, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03213473249091177, 'slippage_tolerance': 0.07705533381505864, 'gas_multiplier': 1.227129971380808}
+[Gen 38] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.03184450872988713, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03184450872988713, 'slippage_tolerance': 0.07673186652403707, 'gas_multiplier': 1.085578219311117}
+[Gen 39] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.02897303588955241, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.02897303588955241, 'slippage_tolerance': 0.08050107539272616, 'gas_multiplier': 1.0655935050311232}
+[Gen 40] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.02675269598545444, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.02675269598545444, 'slippage_tolerance': 0.08627256835098503, 'gas_multiplier': 1.1021459760387167}
+[Gen 41] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.026178806332929176, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.026178806332929176, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.0}
+[Gen 42] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.026178806332929176, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.026178806332929176, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.0}
+[Gen 43] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.026488614687988406, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.026488614687988406, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.0}
+[Gen 44] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.026326150988481636, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.026326150988481636, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.0}
+INFO:     127.0.0.1:63986 - "GET /status HTTP/1.1" 200 OK
+[Gen 45] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.02604022803697643, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.02604022803697643, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.1743771375361605}
+[Gen 46] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.025564742330525483, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.025564742330525483, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.2053345693397404}
+[Gen 47] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.0271403794715059, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.0271403794715059, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.183655654601523}
+[Gen 48] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.029076652070236044, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.029076652070236044, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.1404020597342943}
+[Gen 49] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.028309544703350037, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.028309544703350037, 'slippage_tolerance': 0.09946931995449083, 'gas_multiplier': 1.0}
+[Gen 50] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.028571851719114277, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.028571851719114277, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.0}
+[Gen 51] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.0313782568258396, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.0313782568258396, 'slippage_tolerance': 0.1, 'gas_multiplier': 1.0}
+[Gen 52] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.03376024636606183, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03376024636606183, 'slippage_tolerance': 0.08490727650440691, 'gas_multiplier': 1.1128692449731241}
+[Gen 53] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.03169770023392939, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03169770023392939, 'slippage_tolerance': 0.08625291242780611, 'gas_multiplier': 1.223691250423751}
+[Gen 54] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.033469276576083375, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.033469276576083375, 'slippage_tolerance': 0.08050624507614698, 'gas_multiplier': 1.2882470907923338}
+[Gen 55] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.035364294796915545, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.035364294796915545, 'slippage_tolerance': 0.07883218524082841, 'gas_multiplier': 1.2800964001823745}
+[Gen 56] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.038241226445153514, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.038241226445153514, 'slippage_tolerance': 0.07409199413610926, 'gas_multiplier': 1.3946373864524186}
+[Gen 57] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.04047696934765661, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04047696934765661, 'slippage_tolerance': 0.07120215034580782, 'gas_multiplier': 1.3131932637396062}
+[Gen 58] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.04131912899831456, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04131912899831456, 'slippage_tolerance': 0.060975064691700116, 'gas_multiplier': 1.2048133078262107}
+[Gen 59] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.038911231946668894, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.038911231946668894, 'slippage_tolerance': 0.05749570890906155, 'gas_multiplier': 1.2569762292165003}
+[Gen 60] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.04037123617139037, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04037123617139037, 'slippage_tolerance': 0.06025878249008059, 'gas_multiplier': 1.291639448163467}
+[Gen 61] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.04030953160157775, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04030953160157775, 'slippage_tolerance': 0.06457686813156424, 'gas_multiplier': 1.237188418792426}
+[Gen 62] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.04309510242190421, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04309510242190421, 'slippage_tolerance': 0.06286295561093877, 'gas_multiplier': 1.1962866258586118}
+[Gen 63] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.041587397046848426, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.041587397046848426, 'slippage_tolerance': 0.061943656290141, 'gas_multiplier': 1.1324728662390413}
+[Gen 64] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.03818187103058061, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03818187103058061, 'slippage_tolerance': 0.05628132290854865, 'gas_multiplier': 1.1459580025120981}
+[Gen 65] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.035603662359507196, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.035603662359507196, 'slippage_tolerance': 0.049257327802337963, 'gas_multiplier': 1.0410727200647676}
+[Gen 66] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.03622372969384987, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03622372969384987, 'slippage_tolerance': 0.04751040210051376, 'gas_multiplier': 1.0}
+[Gen 67] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.038563779601237344, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.038563779601237344, 'slippage_tolerance': 0.055981039855196285, 'gas_multiplier': 1.0}
+[Gen 68] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.03911578640982566, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03911578640982566, 'slippage_tolerance': 0.0599394049217483, 'gas_multiplier': 1.0107701925446964}
+[Gen 69] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.03664242240821307, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03664242240821307, 'slippage_tolerance': 0.05075201061955466, 'gas_multiplier': 1.0}
+[Gen 70] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.03687894324971278, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03687894324971278, 'slippage_tolerance': 0.06003766712152447, 'gas_multiplier': 1.004073293034653}
+[Gen 71] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.03733785802633675, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03733785802633675, 'slippage_tolerance': 0.052208221958069984, 'gas_multiplier': 1.0}
+[Gen 72] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.03971574866891403, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03971574866891403, 'slippage_tolerance': 0.061171520896211785, 'gas_multiplier': 1.0}
+[Gen 73] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.03838703250164849, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03838703250164849, 'slippage_tolerance': 0.06381666661521139, 'gas_multiplier': 1.0935380340136598}
+[Gen 74] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.038605747095448215, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.038605747095448215, 'slippage_tolerance': 0.05316813748755779, 'gas_multiplier': 1.2252818115477009}
+[Gen 75] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.04032905611810604, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04032905611810604, 'slippage_tolerance': 0.05516954664213279, 'gas_multiplier': 1.1618868615550828}
+[Gen 76] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.04407929351042483, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04407929351042483, 'slippage_tolerance': 0.05178400478112814, 'gas_multiplier': 1.0627288180177974}
+[Gen 77] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.04407929351042483, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04407929351042483, 'slippage_tolerance': 0.05178400478112814, 'gas_multiplier': 1.0627288180177974}
+[Gen 78] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.043368876178282875, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.043368876178282875, 'slippage_tolerance': 0.06517713792916106, 'gas_multiplier': 1.0}
+[Gen 79] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.04491571393111194, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04491571393111194, 'slippage_tolerance': 0.06344564736120901, 'gas_multiplier': 1.0898986591029798}
+[Gen 80] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.0432558051585524, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.0432558051585524, 'slippage_tolerance': 0.06054876310494569, 'gas_multiplier': 1.1572311337480692}
+[Gen 81] Executing trade: {'pair': 'PEPE/USDC', 'side': 'BUY', 'size': 0.0422626618486316, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.0422626618486316, 'slippage_tolerance': 0.0614641345140249, 'gas_multiplier': 1.0827976492127562}
+[Gen 82] Executing trade: {'pair': 'MOG/USDC', 'side': 'SELL', 'size': 0.04154857252193545, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.04154857252193545, 'slippage_tolerance': 0.05420608791097366, 'gas_multiplier': 1.0}
+[Gen 83] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.037603849695716826, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.037603849695716826, 'slippage_tolerance': 0.053161580257567405, 'gas_multiplier': 1.0057816928343999}
+[Gen 84] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.035644209631045205, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.035644209631045205, 'slippage_tolerance': 0.04134347741526543, 'gas_multiplier': 1.0059725317020414}
+[Gen 85] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.03428312105951416, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03428312105951416, 'slippage_tolerance': 0.03154056231836708, 'gas_multiplier': 1.0}
+[Gen 86] Executing trade: {'pair': 'MOG/USDC', 'side': 'BUY', 'size': 0.032872566842288585, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.032872566842288585, 'slippage_tolerance': 0.034513855352470625, 'gas_multiplier': 1.0}
+[Gen 87] Executing trade: {'pair': 'PEPE/USDC', 'side': 'SELL', 'size': 0.03342148714729163, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.03342148714729163, 'slippage_tolerance': 0.032464908388429824, 'gas_multiplier': 1.0}
+[Gen 88] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'BUY', 'size': 0.034944807666316184, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.034944807666316184, 'slippage_tolerance': 0.025830395932186806, 'gas_multiplier': 1.0}
+INFO:     127.0.0.1:60734 - "POST /interdict HTTP/1.1" 200 OK
+[Gen 89] Executing trade: {'pair': 'DEGEN/USDC', 'side': 'SELL', 'size': 0.036835143585565264, 'estimated_slippage': 0.02, 'gas_estimate': 0.0005}
+Strategy: {'target_pairs': ['DEGEN/USDC', 'PEPE/USDC', 'MOG/USDC'], 'max_position_size': 0.036835143585565264, 'slippage_tolerance': 0.020317905395034294, 'gas_multiplier': 1.0}
+INFO:     127.0.0.1:58452 - "GET /status HTTP/1.1" 200 OK
