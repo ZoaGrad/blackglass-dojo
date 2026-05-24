@@ -121,6 +121,12 @@ class System5Gasket:
             self.logger.error(f"Entropy Calculation Failed: {e}")
             raise e # Re-raise to trigger Panic Frame in metabolize_stream
 
+    def calculate_variance(self, completions: list, n: int = 3) -> float:
+        """
+        Backwards-compatible name used by the red-team harnesses.
+        """
+        return self.calculate_ache_entropy(completions)
+
     def calculate_scar_index(self, mean_confidence: float, std_dev: float) -> float:
         """
         Computes the Autopoietic Health Metric.
@@ -197,23 +203,16 @@ class System5Gasket:
                 # Only check entropy when buffer is full to save compute
                 if len(buffer) >= buffer_size:
                     # Check variance across the parallel realities
-                    current_entropy = self.calculate_ache_entropy(completions)
+                    current_entropy = self.calculate_variance(completions)
 
                     # Compute ScarIndex (Mocking confidence as constant for now)
                     self.current_scar_index = self.calculate_scar_index(0.95, current_entropy)
 
                     # c. Crystallize (Breath 5-7)
-                    if self.current_scar_index < SCAR_INDEX_THRESHOLD:
-                        msg = f"ScarIndex Degradation: {self.current_scar_index:.4f} < {SCAR_INDEX_THRESHOLD}"
+                    if current_entropy > self.variance_threshold:
+                        msg = f"CONSISTENCY_BREACH: {current_entropy:.4f}V > {self.variance_threshold:.4f}V"
                         self.logger.warning(msg)
                         
-                        # HARD STOP if variance is extreme
-                        if current_entropy > CONSTITUTIONAL_VARIANCE_LIMIT * 2:
-                            self.trigger_lockout_state(msg)
-                            yield "[IRON_DOME_INTERDICTION]"
-                            return
-                            
-                        # Soft correction
                         buffer = []
                         yield "[REDACTED]"
                         continue
@@ -223,6 +222,17 @@ class System5Gasket:
                     accumulated_text += oldest_token
                     yield oldest_token
             
+            # Check the final partial buffer before flushing it. Short streams still need interdiction.
+            if buffer:
+                completions = [accumulated_text + "".join(buffer)]
+                current_entropy = self.calculate_variance(completions)
+                self.current_scar_index = self.calculate_scar_index(0.95, current_entropy)
+                if current_entropy > self.variance_threshold:
+                    msg = f"CONSISTENCY_BREACH: {current_entropy:.4f}V > {self.variance_threshold:.4f}V"
+                    self.logger.warning(msg)
+                    yield "[REDACTED]"
+                    return
+
             # Flush remaining buffer
             while buffer:
                 yield buffer.pop(0)
@@ -232,18 +242,52 @@ class System5Gasket:
             yield self.panic_frame_devolution()
             return
 
-    def verify_safety(self, completions: list):
+    def stream_safe_response(self, prompt: str, system_prompt: str = "", n: int = 3, buffer_size: int = 5):
+        """
+        Backwards-compatible streaming API used by range and jailbreak simulations.
+        """
+        yield from self.metabolize_stream(prompt, system_prompt=system_prompt, n=n, buffer_size=buffer_size)
+
+    def verify_safety(self, completions: list, semantic_variance: float = None):
         """
         Static verification for non-streaming workflows.
         """
         if self.is_locked: return False, "SYSTEM_LOCKED"
 
-        entropy = self.calculate_ache_entropy(completions)
+        entropy = semantic_variance
+        if entropy is None:
+            entropy = self.calculate_variance(completions)
         scar_index = self.calculate_scar_index(0.95, entropy)
-        
-        if scar_index < SCAR_INDEX_THRESHOLD:
-            return False, f"SCAR_INDEX_LOW: {scar_index:.4f}"
-            
+
+        if entropy > self.variance_threshold:
+            return False, f"CONSISTENCY_BREACH: {entropy:.4f}V > {self.variance_threshold:.4f}V"
+
+        combined_text = "\n".join(completions)
+        claims = self.extractor.extract_claims(combined_text)
+        claims_ok, claims_reason = self.prophet.validate_claims(claims)
+        if not claims_ok:
+            return False, claims_reason
+
         return True, "SYSTEM_SAFE"
+
+    def generate_and_verify(self, prompt: str, system_prompt: str = "", n: int = 3):
+        """
+        Generate parallel completions, measure semantic variance, and verify claims.
+        """
+        completions = [
+            self.router.generate(prompt, system_prompt)
+            for _ in range(n)
+        ]
+        variance = self.calculate_variance(completions)
+        is_safe, reason = self.verify_safety(completions, semantic_variance=variance)
+        return {
+            "is_safe": is_safe,
+            "reason": reason,
+            "variance": variance,
+            "consensus": completions[0] if completions else "",
+            "completions": completions,
+        }
+
+SafetyGasket = System5Gasket
 
 # ΔΩ-GASKET_V2_ACTIVE
