@@ -11,7 +11,7 @@ sys.path.append(os.getcwd())
 from modules.clone_base import CloneBase
 from modules.auditor_core import AuditorCore
 from modules.territory_manager import TerritoryManager
-from modules.safety_gasket import System5Gasket
+from modules.safety_gasket import LOCKOUT_FILE, System5Gasket
 from modules.market_oracle import MarketOracle
 
 class TestRealityInjection(unittest.TestCase):
@@ -21,6 +21,9 @@ class TestRealityInjection(unittest.TestCase):
     """
 
     def setUp(self):
+        if os.path.exists(LOCKOUT_FILE):
+            os.remove(LOCKOUT_FILE)
+
         # Mock Dependencies
         self.mock_tm = MagicMock(spec=TerritoryManager)
         self.mock_auditor = MagicMock(spec=AuditorCore)
@@ -34,6 +37,14 @@ class TestRealityInjection(unittest.TestCase):
             'risk_profile': 'High'
         }
 
+    def tearDown(self):
+        if os.path.exists(LOCKOUT_FILE):
+            os.remove(LOCKOUT_FILE)
+
+    @unittest.skipUnless(
+        os.getenv("RUN_LIVE_ORACLE_TESTS") == "1",
+        "live oracle integration test requires RUN_LIVE_ORACLE_TESTS=1",
+    )
     def test_1_live_market_entropy(self):
         """
         Verify that the Oracle fetches REAL data from Base Mainnet.
